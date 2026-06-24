@@ -1,0 +1,22 @@
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# PDF files (copyrighted papers)
+*.pdf
+
+# Evaluation reports (may contain full paper text)
+*报告*.md
+*报告*.docx
+*评价报告*.md
+
+# Temporary files
+*.tmp
+*.swp
+*.swo
+*~
+
+# IDE
+.vscode/
+.idea/
